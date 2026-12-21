@@ -116,3 +116,55 @@
  .site-footer>span{order:2;width:100%;font-size:10px}
  .site-footer>a:last-child{order:3;font-size:11px}
 }
+
+/* Layout correction: stronger brand scale and a clear, non-overlapping hero */
+@media(min-width:851px){
+ .site-header{min-height:148px;padding:18px 5vw}
+ .site-header .brand-logos{gap:22px}
+ .site-header .tii-logo{width:220px!important;height:116px!important}
+ .site-header .tinkkrea-logo{width:138px!important;height:128px!important}
+ .site-header .brand-copy{padding-left:24px}
+ .site-header .brand-copy strong{font-size:16px}
+ .site-header .brand-copy small{font-size:12px}
+ .site-header .header-link{font-size:15px;padding:16px 22px}
+ .hero-content{width:49%;max-width:600px}
+ .hero-art{width:43%;right:3%;height:450px}
+ .hero-brand-logos img:first-child{width:210px;height:120px}
+ .tinkkrea-hero-tile{width:158px;height:142px}
+ .art-label,.art-caption{display:none!important}
+}
+.site-footer{min-height:190px;padding:30px 5vw}
+.footer-brand{gap:24px}
+.footer-brand img:first-child{width:190px;height:108px}
+.footer-tinkkrea-tile{width:138px;height:140px;padding:8px}
+.footer-divider{height:88px}
+.site-footer>span{font-size:14px}
+.site-footer>a:last-child{font-size:15px}
+@media(max-width:850px){
+ .site-header{min-height:118px;padding:14px 22px}
+ .site-header .tii-logo{width:168px!important;height:94px!important}
+ .site-header .tinkkrea-logo{width:104px!important;height:100px!important}
+ .site-header .brand-copy strong{font-size:13px}
+ .site-header .brand-copy small{font-size:10px}
+ .hero-content{width:100%;max-width:680px}
+ .hero-art{width:min(88vw,500px);height:340px;bottom:22px}
+ .art-label,.art-caption{display:none!important}
+ .site-footer{min-height:170px;padding:24px 22px}
+ .footer-brand img:first-child{width:155px;height:90px}
+ .footer-tinkkrea-tile{width:110px;height:116px}
+ .footer-divider{height:72px}
+}
+@media(max-width:600px){
+ .site-header{min-height:96px;padding:10px 14px}
+ .site-header .tii-logo{width:112px!important;height:66px!important}
+ .site-header .tinkkrea-logo{width:72px!important;height:74px!important}
+ .site-header .brand-copy{display:none}
+ .site-header .header-link{font-size:10px;padding:10px}
+ .site-footer{min-height:0;padding:22px 14px;gap:12px}
+ .footer-brand{gap:12px}
+ .footer-brand img:first-child{width:126px;height:74px}
+ .footer-tinkkrea-tile{width:82px;height:88px}
+ .footer-divider{height:54px}
+ .site-footer>span{font-size:10px}
+ .site-footer>a:last-child{font-size:11px}
+}
