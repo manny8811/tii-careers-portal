@@ -89,8 +89,12 @@ function doPost(e) {
       sheet.appendRow(row);
       if (token) cache.put("submitted_" + token, "1", 21600);
 
-      sendApplicantConfirmation_(data, applicationId);
-      sendRecruitmentNotice_(data, applicationId, uploaded);
+      // Email delivery is best-effort: a mail-service issue must not turn a
+      // successfully stored application into a misleading submission failure.
+      try { sendApplicantConfirmation_(data, applicationId); }
+      catch (mailError) { console.error("Applicant acknowledgement failed: " + mailError); }
+      try { sendRecruitmentNotice_(data, applicationId, uploaded); }
+      catch (mailError) { console.error("Recruitment notification failed: " + mailError); }
       return html_({ok:true, applicationId:applicationId, message:"Application received."});
     } finally {
       lock.releaseLock();
