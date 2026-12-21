@@ -64,14 +64,12 @@ function doPost(e) {
       const folder = DriveApp.getFolderById(requiredProperty_("UPLOAD_FOLDER_ID"));
       const applicationId = "TII-" + Utilities.formatDate(new Date(), Session.getScriptTimeZone(), "yyyyMMdd") + "-" + Utilities.getUuid().slice(0,8).toUpperCase();
       const applicantFolder = folder.createFolder(applicationId);
-      applicantFolder.setSharing(DriveApp.Access.PRIVATE, DriveApp.Permission.NONE);
 
       const uploaded = [];
       (data.files || []).forEach((file, index) => {
         const bytes = Utilities.base64Decode(file.data);
         const blob = Utilities.newBlob(bytes, file.mimeType, safeName_(file.name));
         const created = applicantFolder.createFile(blob);
-        created.setSharing(DriveApp.Access.PRIVATE, DriveApp.Permission.NONE);
         uploaded.push({name:file.name, url:created.getUrl()});
       });
 
