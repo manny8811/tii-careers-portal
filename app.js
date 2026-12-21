@@ -6,6 +6,22 @@
   const frame = document.getElementById("submission-frame");
   const config = window.TII_CAREERS_CONFIG || {};
   let pendingSubmission = false;
+  let submissionTimer = null;
+
+  window.addEventListener("message", event => {
+    if (!event.data || event.data.type !== "tii-careers-result") return;
+    if (submissionTimer) clearTimeout(submissionTimer);
+    const result = event.data.data || {};
+    if (result.ok) {
+      showStatus("Application received successfully. Your reference number is " + result.applicationId + ". A confirmation email will be sent to your registered email address.", "success");
+      form.reset();
+    } else {
+      showStatus(result.message || "We could not process your application. Please try again or contact admin@tiiedu.com.", "error");
+    }
+    pendingSubmission = false;
+    submitButton.disabled = false;
+    submitButton.querySelector("span").textContent = "Submit application";
+  });
 
   document.querySelectorAll(".apply-role").forEach(button => {
     button.addEventListener("click", () => {
@@ -74,11 +90,17 @@
       submitButton.querySelector("span").textContent = "Submitting…";
       payload.submit();
       payload.remove();
-      showStatus("Your application has been sent to the secure submission service. Please wait for the confirmation email before submitting again.", "success");
-      form.reset();
+      showStatus("Submitting your application securely. Please keep this page open…", "success");
+      submissionTimer = setTimeout(() => {
+        if (!pendingSubmission) return;
+        showStatus("We have not received a confirmation from the submission service yet. Please do not submit repeatedly. Check your email shortly or contact admin@tiiedu.com with your name.", "error");
+        pendingSubmission = false;
+        submitButton.disabled = false;
+        submitButton.querySelector("span").textContent = "Submit application";
+      }, 60000);
     } catch (error) {
+      if (submissionTimer) clearTimeout(submissionTimer);
       showStatus(error.message || "We could not prepare your application. Please try again.", "error");
-    } finally {
       pendingSubmission = false;
       submitButton.disabled = false;
       submitButton.querySelector("span").textContent = "Submit application";
