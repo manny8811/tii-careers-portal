@@ -262,3 +262,8 @@ legend{font-size:13px}
  .upload-hint{font-size:11px}
  .privacy-copy,.form-footnote{font-size:10.5px}
 }
+
+
+/* Footer logos: preserve the supplied original brand colours */
+.site-footer .footer-brand img:first-child{filter:none!important;opacity:1!important}
+.site-footer .footer-tinkkrea-tile img{filter:none!important;opacity:1!important}
