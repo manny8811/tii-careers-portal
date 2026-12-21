@@ -22,27 +22,62 @@
 
   <main>
     <section class="hero">
-      <div class="hero-content"><div class="hero-brand-logos"><img src="TIILogo.png" alt="Tinkering Institute for Innovation"><span class="brand-divider"></span><img src="TinkKreaTM.png" alt="TinkKrea"></div>
+      <div class="hero-content"><div class="hero-brand-logos"><img src="TIILogo.png" alt="Tinkering Institute for Innovation"><span class="brand-divider"></span><span class="tinkkrea-hero-tile"><img src="TinkKreaTM.png" alt="TinkKrea"></span></div>
         <p class="eyebrow"><span></span> CAREERS AT TII | TINKKREA</p>
         <h1>Build what’s next.<br><em>Inspire what’s possible.</em></h1>
         <p class="hero-lede">Join a team helping young minds explore robotics, artificial intelligence, design and the technologies shaping tomorrow.</p>
         <a class="button button-light" href="#open-roles">Explore opportunities <span aria-hidden="true">↓</span></a>
       </div>
       <div class="hero-art" aria-hidden="true">
-        <div class="innovation-glow"></div>
-        <div class="innovation-board">
-          <div class="board-kicker">THE INNOVATION JOURNEY</div>
-          <div class="journey-step step-idea"><span class="step-symbol">✦</span><span><b>IDEAS</b><small>Question · Imagine</small></span><i>01</i></div>
-          <div class="journey-link"></div>
-          <div class="journey-step step-build"><span class="step-symbol">⌘</span><span><b>BUILD</b><small>Code · Create</small></span><i>02</i></div>
-          <div class="journey-link"></div>
-          <div class="journey-step step-impact"><span class="step-symbol">↗</span><span><b>IMPACT</b><small>Test · Transform</small></span><i>03</i></div>
-          <div class="board-footer"><span>ROBOTICS</span><span>AI</span><span>DESIGN</span><span>STEM</span></div>
-        </div>
-        <div class="orbit-chip chip-one"><span>✳</span> THINK</div>
-        <div class="orbit-chip chip-two"><span>⚙</span> MAKE</div>
-      </div>
-      <div class="hero-foot"><span>LEARN · MAKE · EXPLORE</span><span>FORGING THE NEXT</span></div>
+        <div class="art-backdrop"></div>
+        <svg class="innovation-illustration" viewBox="0 0 560 470" role="img" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="armOrange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFC14A"/><stop offset="1" stop-color="#F07827"/></linearGradient>
+            <linearGradient id="armBlue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#B7C7D2"/><stop offset="1" stop-color="#6E8799"/></linearGradient>
+            <linearGradient id="boardGreen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9BE15D"/><stop offset="1" stop-color="#55A92E"/></linearGradient>
+            <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="10"/></filter>
+          </defs>
+          <ellipse cx="285" cy="405" rx="185" ry="25" fill="#020b12" opacity=".38" filter="url(#softShadow)"/>
+          <path d="M90 337H463" stroke="#8FA8B9" stroke-opacity=".3" stroke-width="2" stroke-dasharray="5 9"/>
+          <path d="M112 340V365M445 340V365" stroke="#8FA8B9" stroke-opacity=".35" stroke-width="2"/>
+          <g transform="translate(42 26)">
+            <path d="M124 283L177 228L233 252L205 316L150 330Z" fill="#243E51" stroke="#8FA8B9" stroke-opacity=".5" stroke-width="2"/>
+            <path d="M177 228L213 147Q222 127 245 138L265 151Q281 163 270 183L233 252Z" fill="url(#armBlue)" stroke="#D5E0E6" stroke-width="3"/>
+            <circle cx="248" cy="151" r="23" fill="#243A4A" stroke="#AFC0CB" stroke-width="8"/>
+            <path d="M257 150L324 94Q343 78 361 95L373 107Q388 125 369 141L286 207Z" fill="url(#armOrange)" stroke="#FFC36C" stroke-width="3"/>
+            <circle cx="355" cy="113" r="19" fill="#233B4B" stroke="#F8A23B" stroke-width="8"/>
+            <path d="M370 113L405 98L418 108L405 123L377 128Z" fill="#F5A13A"/>
+            <path d="M419 108L437 91L445 97L433 117L417 122Z" fill="#E9B45A"/>
+            <path d="M205 316L150 330L124 283" fill="none" stroke="#B9C9D2" stroke-opacity=".55" stroke-width="3"/>
+            <rect x="111" y="329" width="113" height="15" rx="7" fill="#718B9D"/>
+          </g>
+          <g transform="translate(325 38)">
+            <rect x="10" y="18" width="150" height="120" rx="15" fill="#18384B" stroke="#6E9BB2" stroke-width="2"/>
+            <rect x="25" y="33" width="120" height="90" rx="8" fill="#102A3A" stroke="#4F7890" stroke-width="1.5"/>
+            <path d="M44 77H69L84 56H112M84 56V40M84 56V93H126" fill="none" stroke="url(#boardGreen)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="44" cy="77" r="6" fill="#F7A52E"/><circle cx="112" cy="56" r="6" fill="#61BD42"/><circle cx="126" cy="93" r="6" fill="#3285D5"/>
+            <path d="M34 139V160M136 139V160M59 160H111" stroke="#91A9B7" stroke-width="3" stroke-linecap="round"/>
+          </g>
+          <g transform="translate(45 54)">
+            <circle cx="64" cy="64" r="45" fill="#F7941D" fill-opacity=".12" stroke="#F7941D" stroke-width="2"/>
+            <path d="M64 31V49M64 79V97M31 64H49M79 64H97M41 41L52 52M76 76L87 87M87 41L76 52M52 76L41 87" stroke="#FFC14A" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="64" cy="64" r="17" fill="#FFC14A"/>
+            <path d="M57 64L63 70L73 57" fill="none" stroke="#173043" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </g>
+          <g transform="translate(368 260)">
+            <path d="M0 42H48L68 22H111" fill="none" stroke="#63BD35" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 7"/>
+            <circle cx="0" cy="42" r="7" fill="#63BD35"/><circle cx="111" cy="22" r="7" fill="#F7941D"/>
+            <rect x="42" y="58" width="112" height="46" rx="12" fill="#19384A" stroke="#6E9BB2" stroke-opacity=".8"/>
+            <text x="98" y="77" fill="#FFFFFF" font-size="9" font-family="Arial,sans-serif" text-anchor="middle" letter-spacing="1.5">PROTOTYPE</text>
+            <text x="98" y="92" fill="#AFC5D1" font-size="8" font-family="Arial,sans-serif" text-anchor="middle">TEST · REFINE</text>
+          </g>
+          <g fill="none" stroke="#A7C1D0" stroke-opacity=".45" stroke-width="2"><path d="M95 190H44V228H18"/><path d="M460 203H500V236H530"/><path d="M260 28V10H292"/></g>
+          <g fill="#FFC14A"><circle cx="18" cy="228" r="5"/><circle cx="530" cy="236" r="5"/><circle cx="292" cy="10" r="5"/></g>
+        </svg>
+        <div class="art-caption"><span>IMAGINE</span><i></i><span>ENGINEER</span><i></i><span>INNOVATE</span></div>
+        <div class="art-label label-robotics">ROBOTICS &amp; MAKING</div>
+        <div class="art-label label-future">IDEAS INTO REALITY</div>
+      </div>      <div class="hero-foot"><span>LEARN · MAKE · EXPLORE</span><span>FORGING THE NEXT</span></div>
     </section>
 
     <section class="intro section-wrap">
