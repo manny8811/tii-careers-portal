@@ -52,3 +52,67 @@
 @media(max-width:1050px) and (min-width:851px){.hero-art{right:0;width:47vw;opacity:.98}.hero-content{max-width:53%}.hero-brand-logos img:first-child{width:190px}.tinkkrea-hero-tile{width:145px;height:132px}}
 @media(max-width:850px){.hero{padding-bottom:410px}.hero-art{top:auto;bottom:28px;left:50%;right:auto;transform:translateX(-50%);width:min(94vw,520px);height:360px}.tinkkrea-hero-tile{width:126px;height:116px;padding:7px}.art-caption{bottom:0}.art-label{font-size:7px;padding:7px 9px}}
 @media(max-width:600px){.site-header .tii-logo{width:92px;height:54px}.site-header .tinkkrea-logo{width:54px;height:62px}.hero-brand-logos{gap:14px}.hero-brand-logos img:first-child{width:145px;height:84px}.tinkkrea-hero-tile{width:105px;height:98px;padding:6px}.brand-divider{height:60px}.hero{padding-bottom:355px}.hero-art{width:100vw;height:315px;bottom:22px}.art-label{font-size:6px}.label-robotics{left:1%;top:20%}.label-future{right:1%;bottom:22%}.art-caption{font-size:7px;letter-spacing:1px;gap:7px}}
+
+/* Header and footer: larger brand presence on light, high-contrast surfaces */
+.site-header{
+ min-height:122px;
+ padding:16px max(5vw,28px);
+ background:linear-gradient(100deg,#f5f8fa 0%,#fffdf8 55%,#f3f8f1 100%);
+ border-bottom:1px solid #dce5e9;
+ box-shadow:0 5px 22px #142b3909;
+ position:relative;
+}
+.site-header:after{content:"";position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--brand-gradient)}
+.site-header .brand-logos{gap:18px}
+.site-header .tii-logo{width:184px;height:100px;object-fit:contain}
+.site-header .tinkkrea-logo{width:112px;height:112px;object-fit:contain}
+.site-header .brand-copy{padding-left:20px;border-color:#cbd7de}
+.site-header .brand-copy strong{font-size:14px;color:#1d2c38}
+.site-header .brand-copy small{font-size:11px;color:#566875}
+.site-header .header-link{font-size:14px;color:#20313e;padding:13px 18px;border:1px solid #d8e2e7;border-radius:8px;background:#ffffffc9}
+.site-header .header-link:hover{border-color:#f7941d;background:#fff}
+.site-header .header-link span{font-size:18px}
+.site-footer{
+ min-height:156px;
+ padding:24px max(5vw,28px);
+ gap:24px;
+ background:linear-gradient(105deg,#edf3f6 0%,#f7f6f0 54%,#eef5eb 100%);
+ color:#233441;
+ border-top:1px solid #dce5e9;
+ position:relative;
+}
+.site-footer:before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--brand-gradient)}
+.footer-brand{gap:18px;flex-shrink:0}
+.footer-brand img:first-child{width:152px;height:88px;object-fit:contain}
+.footer-divider{height:68px;background:#aab9c2}
+.footer-tinkkrea-tile{width:104px;height:112px;padding:6px 8px;border-radius:10px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px #142b3910}
+.footer-tinkkrea-tile img{width:100%;height:100%;object-fit:contain}
+.site-footer>span{font-size:12px;line-height:1.6;color:#435663}
+.site-footer>a:last-child{font-size:13px;font-weight:700;color:#1d4055;border-bottom:1px solid #8aa5b4;padding-bottom:4px}
+@media(max-width:850px){
+ .site-header{min-height:102px;padding:12px 22px}
+ .site-header .tii-logo{width:140px;height:78px}
+ .site-header .tinkkrea-logo{width:82px;height:88px}
+ .site-header .brand-copy strong{font-size:11px}
+ .site-header .brand-copy small{font-size:9px}
+ .site-footer{min-height:135px;padding:20px 22px;flex-wrap:wrap}
+ .footer-brand img:first-child{width:122px;height:72px}
+ .footer-tinkkrea-tile{width:84px;height:90px}
+ .footer-divider{height:56px}
+ .site-footer>span{font-size:11px}
+}
+@media(max-width:600px){
+ .site-header{min-height:90px;padding:10px 14px}
+ .site-header .brand-logos{gap:7px}
+ .site-header .tii-logo{width:96px;height:58px}
+ .site-header .tinkkrea-logo{width:58px;height:66px}
+ .site-header .brand-copy{display:none}
+ .site-header .header-link{font-size:10px;padding:10px 11px;white-space:nowrap}
+ .site-footer{justify-content:center;text-align:center;gap:13px;padding:22px 15px}
+ .footer-brand{width:100%;justify-content:center;gap:12px}
+ .footer-brand img:first-child{width:112px;height:65px}
+ .footer-tinkkrea-tile{width:72px;height:78px}
+ .footer-divider{height:48px}
+ .site-footer>span{order:2;width:100%;font-size:10px}
+ .site-footer>a:last-child{order:3;font-size:11px}
+}
